@@ -1,31 +1,31 @@
 ## League
 
-* C - create league
-* R - get all leagues
-* R - get one league
-* U - update league settings
-* D - delete league
+* Create - create league
+* Read - get all leagues
+* Read - get one league
+* Update - update league settings
+* Delete - delete league
 
 ## Team
 
-* C - create team
-* R - view all teams
-* R - view one team
-* U - update teams settings
-* D - delete team (Leave league)
+* Create - create team
+* Read - view all teams
+* Read - view one team
+* Update - update teams settings
+* Delete - delete team (Leave league)
 
 ## TeamRosters
-* C - Add player to team (no drop)
-* R - View Rosters
-* U - Add + Drop player simultaneously
-* D - Drop a player
+* Create - Add player to team (no drop)
+* Read - View Rosters
+* Update - Add + Drop player simultaneously
+* Delete - Drop a player
 
 ## Search for Players
-* R - Search Query
+* Read - Search Query
 
 ## Mock Draft (Bonus) (mock draft will temporarily lead to your team roster)
-* C - Create Mock Draft
-* R - Get Mock Draft
-* D - Delete Mock Draft
+* Create - Create Mock Draft
+* Read - Get Mock Draft
+* Delete - Delete Mock Draft
 
-Future Features: Trades, Live Draft, H2H Matchups
+Future Features: Trades (Websockets maybe + Full CRUD), Live Draft (Websockets + Partial CRUD), H2H Matchups (Mostly Interface + Math)
