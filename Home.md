@@ -35,7 +35,7 @@
 <h3 align="center">Fantasy Basketball App</h3>
 
   <p align="center">
-    Stock trading website cloning Robinhood
+    Fantasy Basketball App Clone
     <br />
     <a href="https://github.com/MishTails/Capstone-ESPNBasketball"><strong>Explore the docs »</strong></a>
     <br />
