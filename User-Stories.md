@@ -59,6 +59,6 @@
 * As a user, I want to be able to look up various players so that I can add them to my team.
   * I want to be able to see all of the player's stats so that I can make an informed decision on if I want to add them to my team
 
-### Mock Draft (Future Feature maybe?)
+### Mock Draft
 * As a user, I want to be able to prepare for future drafts by drafting a roster against AIs picking players.
   * (Dev note: I will start out simple with just autopick esq functionalities, but then make the AI do different things based on different needs)
