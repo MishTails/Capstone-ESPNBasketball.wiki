@@ -189,27 +189,171 @@ user's information.
       }
     }
     ```
+League:
+### Get all Leagues
 
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /leagues
+  * Body: None
 
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+    {
+      "League": [
+      {
+        "id": "1"
+        "league_name": "My Cool League"
+        "size": "10"
+        "occupancy": "7"
+        "description": "A league for nice casual players who wanna enjoy the NBA"
+        "draftDate": "3/21/2023"
+      }
+      {
+        "id": "2",
+        "league_name": "Ball or Nothing",
+        "size": "12"
+        "occupancy": "3"
+        "description": "Win or go home"
+        "draftDate": "4/21/2023"
+      }
+      ]
+    ```
+
+### Get One League
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /leagues/:leagueId
+  * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+    {
+      "League":  
+      {
+        "id": "1"
+        "league_name": "My Cool League"
+        "size": "10"
+        "description": "A league for nice casual players who wanna enjoy the NBA"
+        "draftDate": "3/21/2023"
+      }
+    ```
+
+## Teams
+### Get all Teams
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /teams
+  * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+    {
+      "Teams": [
+      {
+        "id": "1"
+        "name": "My Killer Team"
+        "logo": "image.url"
+        "team_size": "13"
+        "draft_pick": "2"
+        "user_id": "1"
+        "league_id": "1"
+      }
+      {
+        "id": "2",
+        "name": "Mean Green Machine"
+        "logo": "image.url"
+        "team_size": "13"
+        "draft_pick": "2"
+        "user_id": "2"
+        "league_id": "1"
+      }
+      ]
+    ```
+
+### Get One Team
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /teams/:teamId
+  * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+     "Teams": 
+      {
+        "id": "1"
+        "name": "My Killer Team"
+        "logo": "image.url"
+        "team_size": "13"
+        "draft_pick": "2"
+        "user_id": "1"
+        "league_id": "1"
+      }
+    ```
+
+## Rosters
+### Get Roster of one Team
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /teams/:teamId/roster
+  * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+     "Roster": 
+      {
+        "id": "1"
+        "Players: {
+          "PG"
+          "SG"
+        }
+      }
+    ```
+
+TO DO (Detailed)
 League
 
-* C - create league
-* R - get all leagues
-* R - get one league
+* C - create league 
+* R - get all leagues (Done)
+* R - get one league (Done)
 * U - update league settings
 * D - delete league
 
 Team
 
 * C - create team
-* R - view all teams
-* R - view one team
+* R - view all teams (Done)
+* R - view one team (Done)
 * U - update teams settings
 * D - delete team (Leave league)
 
 Team Rosters
 * C - Add player to team (no drop)
-* R - View Rosters
+* R - View Rosters (Done)
 * U - Add + Drop player simultaneously
 * D - Drop a player
 
