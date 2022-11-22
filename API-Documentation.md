@@ -248,6 +248,50 @@ League:
       }
     ```
 
+### Create a League
+
+Purchase stock to add to portfolio watchlist
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /league
+  * Body: 
+
+     ```json
+     {
+      "id": 1,
+      "league_name": "My Awesome League",
+      "size": 12,
+      "occupancy": 0
+      "description": "A very dope league"
+      }
+    ```
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+     {
+      "id": "1"
+      "league_name": "My Awesome League",
+      "size": "12",
+      "occupancy": 0
+      "description": "A very dope league"
+      }
+    ```
+* Error Response
+  * Status Code: 400
+  * Body:
+
+     ```json
+    {
+      "message": "League name already exists",
+      "statusCode": "400",
+    }
+    ```
+
+
 ## Teams
 ### Get all Teams
 
@@ -316,39 +360,7 @@ League:
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /teams/:teamId/roster
-  * Body: None
-
-* Successful Response
-  * Status Code: 200
-  * Body:
-
-     ```json
-     "Roster": 
-      {
-        "id": "1"
-        "Players: {
-          "PG": "Steph Curry"
-          "SG": "Klay Thompson
-          "G": "Jordan Poole"
-          "SF": "Andrew Wiggins"
-          "PF": "Draymond Green"
-          "F": "Jonathan Kuminga"
-          "C": "Kevon Looney"
-          "Flex1": "Donte DiVincenzo"
-          "Flex2": "Moses Moody"
-          "Flex3": "James Wiseman"
-        }
-      }
-    ```
-
-## Rosters
-### Get Roster of one Team
-
-* Require Authentication: true
-* Request
-  * Method: GET
-  * URL: /teams/:teamId/roster
+  * URL: /teams/:teamId/mockdraft/:mockdraftId/roster
   * Body: None
 
 * Successful Response
@@ -388,23 +400,38 @@ League:
   * Body:
 
      ```json
+     "Roster": [
+      {
+        "id": "1"
+        "mockdraft_id": 1
+        "draft_pick": 8
+      }
+      {
+        "id": "1"
+        "mockdraft_id": 2
+        "draft_pick": 4
+      }
+    ]
+    ```
+
+### Get A Mock Drafts
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /teams/:teamId/mockdrafts/:mockdraftsId
+  * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
      "Roster": 
       {
         "id": "1"
         "mockdraft_id": 1
-        "PG": "Steph Curry"
-        "SG": "Klay Thompson
-        "G": "Jordan Poole"
-        "SF": "Andrew Wiggins"
-        "PF": "Draymond Green"
-        "F": "Jonathan Kuminga"
-        "C": "Kevon Looney"
-        "Flex1": "Donte DiVincenzo"
-        "Flex2": "Moses Moody"
-        "Flex3": "James Wiseman"
-        "Bench1: "Anthony Lamb"
-        "Bench2": "JaMycheal Green"
-        "Bench3": "Andre Iguodala"
+        "draft_pick": 8
       }
     ```
 
@@ -439,7 +466,7 @@ Gets the queried result for players by name
 TO DO (Detailed)
 League
 
-* C - create league 
+* C - create league (Done)
 * R - get all leagues (Done)
 * R - get one league (Done)
 * U - update league settings
@@ -455,63 +482,18 @@ Team
 
 Rosters
 * C - Add player to team (no drop)
-
 * R - View Rosters (Done)
-
-
+* U - Add + Drop player simultaneously
+* D - Drop a player
 
 Mock Drafts
-* R - View all mockdrafts
-* D - Drop a player
+* C - Create a Mock Draft
+* R - View all mockdrafts (Done)
+* R - View one mockdraft (Done)
+* D - Delete a mock draft
 
 Search for Players
 * R - Search Query (Done)
 
-Mock Draft (mock draft will temporarily lead to your team roster)
-* C - Create Mock Draft
-* R - Get Mock Draft
-* D - Delete Mock Draft
 
 
-### Buy Stock
-
-Purchase stock to add to portfolio watchlist
-
-* Require Authentication: true
-* Request
-  * Method: POST
-  * URL: /stocks/:symbol
-  * Body: 
-
-     ```json
-     {
-      "id": "1",
-      "user_id": "1",
-      "stock_id": "1" OR "AAPL",
-      "num_shares": "20"
-      "price": "123.45"
-      }
-    ```
-
-* Successful Response
-  * Status Code: 200
-  * Body:
-
-     ```json
-     {
-      "id": "1",
-      "user_id": "1",
-      "stock_id": "1" OR "AAPL",
-      "num_shares": "20"
-      }
-    ```
-* Error Response
-  * Status Code: 404
-  * Body:
-
-     ```json
-    {
-      "message": "Insufficient funds",
-      "statusCode": "400",
-    }
-    ```
