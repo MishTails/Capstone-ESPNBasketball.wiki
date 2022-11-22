@@ -342,6 +342,100 @@ League:
       }
     ```
 
+## Rosters
+### Get Roster of one Team
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /teams/:teamId/roster
+  * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+     "Roster": 
+      {
+        "id": "1"
+        "Players: {
+          "PG": "Steph Curry"
+          "SG": "Klay Thompson
+          "G": "Jordan Poole"
+          "SF": "Andrew Wiggins"
+          "PF": "Draymond Green"
+          "F": "Jonathan Kuminga"
+          "C": "Kevon Looney"
+          "Flex1": "Donte DiVincenzo"
+          "Flex2": "Moses Moody"
+          "Flex3": "James Wiseman"
+        }
+      }
+    ```
+
+## Mock Drafts
+### Get All Mock Drafts
+
+* Require Authentication: true
+* Request
+  * Method: GET
+  * URL: /teams/:teamId/mockdrafts
+  * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+     "Roster": 
+      {
+        "id": "1"
+        "mockdraft_id": 1
+        "PG": "Steph Curry"
+        "SG": "Klay Thompson
+        "G": "Jordan Poole"
+        "SF": "Andrew Wiggins"
+        "PF": "Draymond Green"
+        "F": "Jonathan Kuminga"
+        "C": "Kevon Looney"
+        "Flex1": "Donte DiVincenzo"
+        "Flex2": "Moses Moody"
+        "Flex3": "James Wiseman"
+        "Bench1: "Anthony Lamb"
+        "Bench2": "JaMycheal Green"
+        "Bench3": "Andre Iguodala"
+      }
+    ```
+
+## Player Search
+
+### Search for Players
+
+Gets the queried result for players by name
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /search/:name
+  * Body: None
+
+* Successful Response
+  * Status Code: 200
+  * Body: **pulls up results of all players like the name entered.
+     
+     
+* Error Response
+  * Status Code: 404
+  * Body:
+
+     ```json
+    {
+      "message": "Stock not Found",
+      "statusCode": "404",
+    }
+    ```
+
 TO DO (Detailed)
 League
 
@@ -359,16 +453,65 @@ Team
 * U - update teams settings
 * D - delete team (Leave league)
 
-Team Rosters
+Rosters
 * C - Add player to team (no drop)
+
 * R - View Rosters (Done)
-* U - Add + Drop player simultaneously
+
+
+
+Mock Drafts
+* R - View all mockdrafts
 * D - Drop a player
 
 Search for Players
-* R - Search Query
+* R - Search Query (Done)
 
 Mock Draft (mock draft will temporarily lead to your team roster)
 * C - Create Mock Draft
 * R - Get Mock Draft
 * D - Delete Mock Draft
+
+
+### Buy Stock
+
+Purchase stock to add to portfolio watchlist
+
+* Require Authentication: true
+* Request
+  * Method: POST
+  * URL: /stocks/:symbol
+  * Body: 
+
+     ```json
+     {
+      "id": "1",
+      "user_id": "1",
+      "stock_id": "1" OR "AAPL",
+      "num_shares": "20"
+      "price": "123.45"
+      }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Body:
+
+     ```json
+     {
+      "id": "1",
+      "user_id": "1",
+      "stock_id": "1" OR "AAPL",
+      "num_shares": "20"
+      }
+    ```
+* Error Response
+  * Status Code: 404
+  * Body:
+
+     ```json
+    {
+      "message": "Insufficient funds",
+      "statusCode": "400",
+    }
+    ```
