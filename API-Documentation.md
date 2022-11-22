@@ -328,8 +328,16 @@ League:
       {
         "id": "1"
         "Players: {
-          "PG"
-          "SG"
+          "PG": "Steph Curry"
+          "SG": "Klay Thompson
+          "G": "Jordan Poole"
+          "SF": "Andrew Wiggins"
+          "PF": "Draymond Green"
+          "F": "Jonathan Kuminga"
+          "C": "Kevon Looney"
+          "Flex1": "Donte DiVincenzo"
+          "Flex2": "Moses Moody"
+          "Flex3": "James Wiseman"
         }
       }
     ```
