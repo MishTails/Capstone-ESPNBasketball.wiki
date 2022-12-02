@@ -29,7 +29,9 @@
 <br />
 <div align="center">
   <a href="https://github.com/MishTails/Capstone-ESPNBasketball">
-    Logo Coming Soon
+    
+![halfcourtLogo-PhotoRoom (2)](https://user-images.githubusercontent.com/108594436/205187601-d8574408-3280-4841-ae10-32a04ca5dc11.png)
+
   </a>
 
 <h3 align="center">Fantasy Basketball App</h3>
@@ -98,8 +100,6 @@ Frameworks, Platforms, Libraries and APIs
 [![Flask][Flask.py]][Flask-url]
 ![HTML5][HTML.html]
 ![CSS3][CSS.css]
-Yahoo Fantasy Sports API
-Open Auth
 
 Database
 
@@ -121,27 +121,24 @@ To get a local copy up and running follow these simple example steps.
 
 ### Prerequisites
 
-This is an example of how to list things you need to use the software and how to install them.
-* npm
-  ```sh
-  npm install npm@latest -g
-  ```
+
 
 ### Installation
 
 1. Get a free API Key at [https://example.com](https://example.com)
 2. Clone the repo
    ```sh
-   git clone https://github.com/Dylluu/teamDobby.git
+   git clone https://github.com/MishTails/Capstone-ESPNBasketball
    ```
-3. Install NPM packages
+3. Install NPM packages on the front end
    ```sh
    npm install
    ```
-4. Enter your API in `config.js`
-   ```js
-   const API_KEY = 'ENTER YOUR API';
+4. Install NPM packages on the back end
+   ```sh
+   pipenv install
    ```
+
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
