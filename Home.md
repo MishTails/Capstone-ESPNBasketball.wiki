@@ -34,7 +34,7 @@
 
   </a>
 
-<h3 align="center">Fantasy Basketball App</h3>
+<h3 align="center">Halfcourt</h3>
 
   <p align="center">
     Fantasy Basketball App Clone
@@ -81,7 +81,7 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-(Fantasy Basketball App) is a webapp where you will be able to draft your favorite fantasy basketball players and compete with your friends.
+Halfcourt is a webapp where you will be able to draft your favorite fantasy basketball players and compete with your friends.
 
 
 
