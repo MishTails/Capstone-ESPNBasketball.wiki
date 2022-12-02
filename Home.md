@@ -42,7 +42,7 @@
     <a href="https://github.com/MishTails/Capstone-ESPNBasketball"><strong>Explore the docs »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/MishTails/Capstone-ESPNBasketbally">View Demo</a>
+    <a href="https://halfcourt-cap.onrender.com/">View Demo</a>
     ·
     <a href="https://github.com/MishTails/Capstone-ESPNBasketball/issues">Report Bug</a>
     ·
