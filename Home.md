@@ -125,16 +125,15 @@ To get a local copy up and running follow these simple example steps.
 
 ### Installation
 
-1. Get a free API Key at [https://example.com](https://example.com)
-2. Clone the repo
+1. Clone the repo
    ```sh
    git clone https://github.com/MishTails/Capstone-ESPNBasketball
    ```
-3. Install NPM packages on the front end
+2. Install NPM packages on the front end
    ```sh
    npm install
    ```
-4. Install NPM packages on the back end
+3. Install NPM packages on the back end
    ```sh
    pipenv install
    ```
