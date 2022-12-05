@@ -17,10 +17,9 @@
 ## TeamRosters
 * Create - Add player to team (no drop)
 * Read - View Rosters
-* Update - Add + Drop player simultaneously
 * Delete - Drop a player
 
-## Search for Players
+## Players
 * Read - Search Query
 
 ## Mock Draft (Bonus) (mock draft will temporarily lead to your team roster)
